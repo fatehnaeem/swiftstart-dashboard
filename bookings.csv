@@ -1,0 +1,501 @@
+booking_id,date,service_type,user_country,status,price_usd
+1,2026-04-03,Specialized Academic Support,Australia,In Progress,50.14
+2,2025-11-10,Custom Legal Services,Germany,Pending,90.64
+3,2025-12-15,Concierge Services,Pakistan,In Progress,418.05
+4,2026-03-13,Foundation Tier,Spain,In Progress,72.05
+5,2026-04-15,Premium Tier,UAE,Pending,286.28
+6,2026-02-09,Concierge Services,Hong Kong,Completed,115.73
+7,2026-04-15,Concierge Services,Australia,Completed,126.03
+8,2025-12-26,Foundation Tier,South Korea,In Progress,60.19
+9,2026-02-27,Premium Tier,France,Pending,135.93
+10,2026-01-14,Mid Tier,Pakistan,Cancelled,89.89
+11,2025-11-12,Mid Tier,France,In Progress,156.03
+12,2026-04-01,Premium Tier,South Korea,Completed,460.8
+13,2025-12-14,Custom Legal Services,Hong Kong,Completed,418.4
+14,2025-11-19,Premium Tier,Pakistan,Completed,316.18
+15,2026-04-15,Premium Tier,Mexico,Cancelled,295.48
+16,2025-11-07,Family Visa Advisory,Hong Kong,Completed,390.71
+17,2026-02-15,Specialized Academic Support,Canada,Cancelled,366.4
+18,2025-10-24,Custom Legal Services,Canada,Completed,101.48
+19,2026-01-12,Custom Legal Services,Japan,Completed,299.44
+20,2026-02-14,Specialized Academic Support,Italy,Cancelled,425.54
+21,2026-03-02,Foundation Tier,South Korea,Pending,434.77
+22,2026-02-16,Concierge Services,Mexico,Cancelled,191.85
+23,2025-12-17,Custom Tier,UAE,Pending,407.91
+24,2025-10-26,Custom Tier,Mexico,Pending,474.29
+25,2025-10-30,Family Visa Advisory,Canada,Cancelled,317.76
+26,2025-11-05,Family Visa Advisory,Italy,Cancelled,175.59
+27,2026-01-23,Concierge Services,Sweden,Pending,453.02
+28,2025-11-06,Concierge Services,China,Completed,474.46
+29,2026-03-26,Foundation Tier,South Korea,Pending,272.83
+30,2026-03-29,Concierge Services,Japan,In Progress,124.04
+31,2026-01-23,Custom Tier,India,Cancelled,487.05
+32,2026-01-05,Mid Tier,USA,Completed,370.46
+33,2026-02-28,Premium Tier,Hong Kong,In Progress,91.28
+34,2026-01-21,Specialized Academic Support,Mexico,In Progress,367.49
+35,2025-11-14,Custom Legal Services,China,Cancelled,387.31
+36,2025-10-27,Premium Tier,Brazil,In Progress,131.62
+37,2026-01-23,Premium Tier,Hong Kong,Cancelled,85.99
+38,2026-02-06,Foundation Tier,France,In Progress,206.79
+39,2026-01-18,Mid Tier,Sweden,In Progress,418.63
+40,2025-12-25,Premium Tier,China,Pending,313.59
+41,2025-11-30,Custom Legal Services,Germany,Pending,276.36
+42,2026-03-22,Premium Tier,UK,In Progress,466.78
+43,2026-04-03,Specialized Academic Support,Brazil,Pending,401.74
+44,2025-11-08,Custom Tier,Canada,Completed,298.89
+45,2026-01-07,Concierge Services,UAE,Completed,350.97
+46,2026-01-22,Custom Legal Services,Italy,Completed,403.67
+47,2026-01-12,Premium Tier,China,Pending,461.59
+48,2026-01-19,Foundation Tier,Spain,Completed,134.01
+49,2026-02-05,Custom Legal Services,Netherlands,Cancelled,276.26
+50,2025-12-12,Family Visa Advisory,Pakistan,In Progress,149.44
+51,2025-12-20,Family Visa Advisory,China,Cancelled,101.65
+52,2026-01-22,Family Visa Advisory,UK,Cancelled,152.32
+53,2026-01-06,Mid Tier,Japan,Pending,476.83
+54,2025-11-16,Premium Tier,Japan,Cancelled,431.61
+55,2026-01-28,Custom Legal Services,South Korea,Cancelled,363.22
+56,2026-02-13,Concierge Services,Australia,Pending,390.44
+57,2025-10-21,Foundation Tier,Japan,Completed,459.82
+58,2025-11-19,Premium Tier,Brazil,Pending,188.34
+59,2025-11-16,Custom Legal Services,China,Completed,362.99
+60,2025-10-17,Concierge Services,Sweden,In Progress,308.26
+61,2026-02-10,Foundation Tier,Spain,Completed,479.82
+62,2026-01-08,Foundation Tier,USA,Cancelled,249.77
+63,2025-10-24,Specialized Academic Support,India,In Progress,223.1
+64,2026-02-09,Custom Legal Services,Brazil,Cancelled,362.22
+65,2025-12-24,Specialized Academic Support,Mexico,Completed,286.02
+66,2025-10-29,Specialized Academic Support,Netherlands,Pending,116.44
+67,2026-01-22,Concierge Services,UK,Completed,114.97
+68,2025-11-20,Premium Tier,Mexico,Cancelled,65.75
+69,2026-04-12,Specialized Academic Support,Hong Kong,Cancelled,284.88
+70,2026-03-15,Custom Tier,UAE,Pending,141.07
+71,2026-04-03,Concierge Services,France,Completed,59.25
+72,2026-03-29,Premium Tier,France,Pending,425.73
+73,2025-11-09,Foundation Tier,Italy,Pending,499.96
+74,2025-11-15,Custom Tier,Pakistan,In Progress,359.49
+75,2026-03-03,Family Visa Advisory,Japan,In Progress,99.18
+76,2025-12-25,Mid Tier,UK,Completed,376.41
+77,2026-03-31,Specialized Academic Support,India,Cancelled,260.29
+78,2025-11-15,Premium Tier,UAE,Completed,255.11
+79,2026-01-31,Specialized Academic Support,Hong Kong,Completed,357.62
+80,2026-02-05,Premium Tier,Australia,Pending,173.56
+81,2025-12-17,Foundation Tier,Italy,In Progress,407.91
+82,2025-12-11,Premium Tier,Australia,In Progress,74.61
+83,2025-11-20,Custom Legal Services,Pakistan,Pending,94.02
+84,2025-10-24,Foundation Tier,Japan,Completed,474.66
+85,2025-10-26,Concierge Services,Canada,Pending,259.99
+86,2025-12-25,Custom Tier,Singapore,In Progress,224.23
+87,2025-11-12,Family Visa Advisory,UAE,In Progress,275.97
+88,2026-02-07,Specialized Academic Support,Spain,Pending,94.99
+89,2025-12-03,Specialized Academic Support,Mexico,Completed,247.5
+90,2026-03-05,Premium Tier,India,Completed,250.99
+91,2026-03-26,Specialized Academic Support,Germany,Completed,72.47
+92,2026-01-19,Custom Legal Services,France,Completed,441.15
+93,2025-11-11,Premium Tier,Spain,In Progress,140.22
+94,2025-11-25,Custom Tier,UAE,In Progress,310.72
+95,2026-04-06,Custom Legal Services,Singapore,Pending,187.61
+96,2026-04-05,Family Visa Advisory,Hong Kong,Cancelled,211.68
+97,2026-01-24,Premium Tier,Netherlands,Pending,457.83
+98,2025-11-25,Family Visa Advisory,Spain,Cancelled,468.27
+99,2025-12-17,Family Visa Advisory,Singapore,Cancelled,276.81
+100,2026-01-09,Custom Tier,UAE,Pending,268.65
+101,2026-01-31,Custom Legal Services,Hong Kong,Cancelled,198.44
+102,2026-02-08,Foundation Tier,Germany,Completed,484.49
+103,2026-01-21,Foundation Tier,Sweden,Completed,59.32
+104,2026-03-04,Foundation Tier,India,Cancelled,71.34
+105,2026-02-12,Premium Tier,Australia,Pending,271.77
+106,2026-01-24,Custom Legal Services,USA,Completed,337.4
+107,2026-01-31,Family Visa Advisory,USA,Pending,256.41
+108,2025-12-14,Mid Tier,Brazil,Cancelled,66.06
+109,2026-03-08,Premium Tier,Singapore,Cancelled,477.81
+110,2025-10-28,Foundation Tier,Netherlands,Completed,347.04
+111,2025-12-14,Mid Tier,France,In Progress,219.62
+112,2026-02-24,Mid Tier,UK,Cancelled,107.73
+113,2026-03-12,Premium Tier,Australia,Completed,256.98
+114,2025-10-22,Premium Tier,Australia,Pending,308.89
+115,2026-02-04,Specialized Academic Support,Australia,Pending,90.55
+116,2026-01-06,Mid Tier,Sweden,Completed,284.38
+117,2026-01-07,Premium Tier,France,Completed,92.88
+118,2026-01-16,Concierge Services,Germany,In Progress,378.95
+119,2025-11-04,Concierge Services,Italy,Pending,225.01
+120,2025-11-14,Foundation Tier,China,In Progress,193.72
+121,2026-02-16,Foundation Tier,Canada,Completed,134.92
+122,2026-03-02,Foundation Tier,Pakistan,In Progress,289.84
+123,2025-11-25,Mid Tier,Brazil,In Progress,216.37
+124,2026-02-02,Custom Legal Services,France,In Progress,91.49
+125,2025-12-10,Family Visa Advisory,Hong Kong,In Progress,51.9
+126,2026-03-22,Premium Tier,Pakistan,In Progress,301.52
+127,2025-11-01,Concierge Services,Canada,Completed,186.47
+128,2025-11-09,Foundation Tier,Netherlands,Completed,194.08
+129,2025-12-04,Custom Legal Services,Italy,Pending,412.92
+130,2026-03-08,Custom Legal Services,Hong Kong,Completed,112.68
+131,2025-12-17,Concierge Services,France,In Progress,468.79
+132,2025-10-20,Custom Legal Services,Australia,Pending,110.27
+133,2026-04-10,Concierge Services,Spain,Pending,419.63
+134,2026-02-22,Mid Tier,Singapore,Cancelled,149.65
+135,2026-01-09,Concierge Services,Mexico,Cancelled,323.53
+136,2026-01-06,Foundation Tier,Hong Kong,Completed,406.2
+137,2026-02-21,Custom Tier,Germany,In Progress,201.0
+138,2025-12-09,Specialized Academic Support,Japan,Pending,405.63
+139,2026-01-14,Premium Tier,Spain,Pending,398.02
+140,2026-02-04,Custom Legal Services,Mexico,Cancelled,406.09
+141,2026-03-25,Foundation Tier,Italy,In Progress,273.82
+142,2026-01-19,Specialized Academic Support,Singapore,Pending,241.39
+143,2026-01-15,Foundation Tier,UK,Cancelled,285.96
+144,2025-10-25,Mid Tier,Sweden,In Progress,352.94
+145,2025-11-11,Family Visa Advisory,France,Completed,246.34
+146,2025-12-22,Specialized Academic Support,South Korea,Completed,124.42
+147,2025-11-25,Premium Tier,UAE,Pending,476.96
+148,2025-11-16,Family Visa Advisory,India,In Progress,145.06
+149,2025-12-08,Foundation Tier,South Korea,Pending,109.33
+150,2026-02-26,Foundation Tier,Pakistan,Pending,394.91
+151,2025-12-07,Foundation Tier,Pakistan,In Progress,408.17
+152,2026-01-22,Family Visa Advisory,UAE,Cancelled,355.71
+153,2025-12-20,Specialized Academic Support,UK,Pending,404.14
+154,2025-10-30,Custom Legal Services,China,Cancelled,347.89
+155,2026-03-24,Mid Tier,France,Completed,488.59
+156,2026-04-09,Custom Legal Services,India,Cancelled,68.18
+157,2025-12-25,Concierge Services,Canada,Pending,139.59
+158,2025-12-12,Mid Tier,South Korea,In Progress,200.82
+159,2025-11-09,Custom Legal Services,Mexico,In Progress,105.29
+160,2026-03-15,Premium Tier,China,Pending,75.24
+161,2026-01-15,Mid Tier,Mexico,Completed,110.68
+162,2025-11-23,Foundation Tier,Mexico,Cancelled,305.99
+163,2025-12-03,Family Visa Advisory,UAE,Pending,102.59
+164,2025-10-19,Premium Tier,Spain,Completed,141.94
+165,2026-02-07,Premium Tier,Germany,Cancelled,61.93
+166,2026-04-09,Premium Tier,Hong Kong,Pending,341.21
+167,2025-12-29,Premium Tier,Italy,Pending,383.63
+168,2026-03-28,Foundation Tier,Canada,Completed,197.71
+169,2026-02-05,Premium Tier,Hong Kong,Pending,293.48
+170,2026-03-08,Family Visa Advisory,Australia,Pending,242.05
+171,2026-03-24,Custom Tier,Canada,Completed,272.51
+172,2026-02-27,Specialized Academic Support,Mexico,Cancelled,373.66
+173,2026-02-10,Foundation Tier,UK,Cancelled,375.84
+174,2025-12-11,Concierge Services,Netherlands,Cancelled,118.64
+175,2026-03-09,Foundation Tier,South Korea,Pending,434.23
+176,2026-01-02,Premium Tier,Australia,Completed,56.26
+177,2026-03-05,Family Visa Advisory,UAE,Pending,224.12
+178,2026-01-17,Concierge Services,Spain,Cancelled,264.23
+179,2026-01-04,Custom Legal Services,Italy,Pending,418.81
+180,2026-01-04,Custom Tier,Italy,In Progress,475.81
+181,2025-10-30,Premium Tier,UAE,Cancelled,107.23
+182,2026-04-09,Specialized Academic Support,Netherlands,Completed,417.86
+183,2025-11-28,Custom Legal Services,Australia,Cancelled,481.28
+184,2025-12-23,Concierge Services,Mexico,Cancelled,170.78
+185,2025-11-27,Custom Legal Services,Pakistan,Cancelled,206.23
+186,2026-03-13,Custom Legal Services,Netherlands,Completed,235.69
+187,2026-03-27,Specialized Academic Support,Australia,Completed,425.73
+188,2026-02-17,Custom Tier,Hong Kong,Pending,61.62
+189,2026-03-29,Specialized Academic Support,Japan,In Progress,426.96
+190,2026-03-26,Concierge Services,Mexico,Cancelled,128.83
+191,2026-01-24,Custom Legal Services,Netherlands,Cancelled,470.22
+192,2026-02-26,Custom Legal Services,Sweden,Pending,62.09
+193,2025-11-21,Foundation Tier,China,Completed,412.25
+194,2025-12-17,Foundation Tier,Japan,In Progress,424.09
+195,2025-11-06,Family Visa Advisory,Singapore,Completed,348.48
+196,2026-02-24,Specialized Academic Support,UAE,Cancelled,469.33
+197,2026-02-05,Mid Tier,UK,In Progress,265.14
+198,2026-01-15,Specialized Academic Support,Pakistan,In Progress,329.88
+199,2025-12-26,Family Visa Advisory,Australia,Pending,72.75
+200,2025-11-23,Specialized Academic Support,China,Cancelled,154.89
+201,2025-11-23,Family Visa Advisory,India,In Progress,367.64
+202,2026-03-18,Family Visa Advisory,South Korea,Cancelled,143.29
+203,2025-12-16,Custom Legal Services,Italy,Cancelled,181.52
+204,2025-12-27,Custom Legal Services,Netherlands,In Progress,141.44
+205,2026-01-03,Concierge Services,UAE,Completed,64.0
+206,2025-11-26,Custom Tier,UK,Pending,273.68
+207,2025-11-30,Premium Tier,France,Completed,359.56
+208,2026-03-14,Custom Tier,Hong Kong,Pending,426.3
+209,2025-12-08,Specialized Academic Support,Pakistan,Cancelled,201.71
+210,2025-10-19,Custom Tier,UAE,Pending,280.22
+211,2026-01-28,Specialized Academic Support,Australia,Cancelled,94.89
+212,2025-10-31,Mid Tier,UAE,Completed,453.55
+213,2025-11-23,Concierge Services,Spain,Completed,495.67
+214,2025-12-14,Mid Tier,Germany,Pending,283.93
+215,2026-03-21,Mid Tier,Italy,In Progress,78.82
+216,2025-11-23,Specialized Academic Support,India,Pending,226.47
+217,2026-03-14,Custom Tier,Netherlands,Completed,152.32
+218,2026-01-05,Specialized Academic Support,Mexico,Completed,319.3
+219,2025-12-02,Foundation Tier,Brazil,Pending,298.36
+220,2025-11-07,Premium Tier,Germany,In Progress,495.83
+221,2025-11-30,Custom Tier,Italy,Completed,412.98
+222,2026-01-28,Specialized Academic Support,China,Pending,376.01
+223,2025-12-08,Custom Tier,Pakistan,Completed,318.87
+224,2026-01-24,Custom Legal Services,Pakistan,In Progress,71.05
+225,2026-03-27,Premium Tier,Italy,Cancelled,252.71
+226,2026-03-03,Mid Tier,France,Cancelled,170.4
+227,2025-10-27,Custom Tier,Italy,Cancelled,348.77
+228,2025-11-16,Mid Tier,France,In Progress,66.91
+229,2026-04-05,Family Visa Advisory,Netherlands,Pending,332.66
+230,2025-12-07,Specialized Academic Support,Canada,Completed,291.04
+231,2026-03-10,Family Visa Advisory,Mexico,In Progress,80.82
+232,2026-02-14,Specialized Academic Support,South Korea,Pending,134.98
+233,2025-10-27,Premium Tier,France,In Progress,355.66
+234,2025-12-13,Concierge Services,UAE,Cancelled,381.84
+235,2026-03-07,Custom Legal Services,UK,In Progress,260.9
+236,2026-02-25,Family Visa Advisory,Japan,In Progress,197.74
+237,2026-01-14,Premium Tier,Sweden,Cancelled,379.79
+238,2026-02-18,Premium Tier,Sweden,Completed,171.93
+239,2026-02-20,Mid Tier,Spain,Pending,480.78
+240,2025-11-03,Family Visa Advisory,Germany,Cancelled,373.28
+241,2026-01-05,Concierge Services,UAE,Pending,407.42
+242,2026-02-26,Concierge Services,South Korea,Cancelled,230.23
+243,2025-10-21,Specialized Academic Support,Hong Kong,In Progress,292.97
+244,2026-03-08,Specialized Academic Support,USA,Cancelled,152.51
+245,2026-02-04,Family Visa Advisory,Pakistan,Pending,344.43
+246,2026-03-02,Foundation Tier,Australia,In Progress,325.34
+247,2025-11-23,Custom Tier,Japan,In Progress,458.11
+248,2026-01-16,Custom Legal Services,Sweden,In Progress,280.33
+249,2026-01-27,Specialized Academic Support,UK,Cancelled,337.9
+250,2026-03-20,Concierge Services,UK,Cancelled,463.93
+251,2026-01-10,Custom Tier,India,Completed,319.63
+252,2025-11-16,Custom Legal Services,UK,Completed,460.93
+253,2026-03-04,Specialized Academic Support,Netherlands,Completed,153.79
+254,2025-10-24,Foundation Tier,France,Completed,120.23
+255,2026-02-27,Premium Tier,Italy,Pending,420.22
+256,2025-10-27,Family Visa Advisory,Japan,Pending,403.9
+257,2025-12-21,Concierge Services,China,Pending,209.43
+258,2026-02-28,Mid Tier,Hong Kong,Pending,421.54
+259,2026-04-05,Custom Tier,France,Completed,108.35
+260,2025-11-21,Concierge Services,Pakistan,Completed,62.98
+261,2025-12-11,Concierge Services,Canada,Cancelled,223.97
+262,2026-04-01,Foundation Tier,Germany,Cancelled,93.73
+263,2026-01-20,Family Visa Advisory,Mexico,Completed,295.61
+264,2026-01-19,Custom Tier,India,Pending,185.89
+265,2026-02-13,Foundation Tier,Italy,Pending,363.54
+266,2026-01-13,Custom Legal Services,Canada,In Progress,432.69
+267,2025-12-14,Specialized Academic Support,China,Pending,490.81
+268,2025-12-18,Family Visa Advisory,Pakistan,Pending,71.39
+269,2026-03-16,Mid Tier,Japan,Cancelled,205.29
+270,2026-01-30,Concierge Services,Mexico,Completed,312.19
+271,2026-02-23,Family Visa Advisory,Netherlands,Cancelled,347.11
+272,2026-03-29,Specialized Academic Support,Brazil,In Progress,209.73
+273,2025-11-16,Foundation Tier,France,Pending,469.7
+274,2026-01-04,Family Visa Advisory,China,In Progress,95.65
+275,2025-11-27,Premium Tier,Germany,Completed,417.72
+276,2026-03-18,Concierge Services,India,Cancelled,461.09
+277,2026-02-14,Mid Tier,Italy,Cancelled,133.41
+278,2026-03-12,Specialized Academic Support,UAE,Cancelled,149.21
+279,2025-10-21,Specialized Academic Support,Hong Kong,In Progress,56.91
+280,2026-02-16,Custom Legal Services,Hong Kong,Completed,90.03
+281,2026-02-08,Foundation Tier,China,In Progress,477.41
+282,2025-12-16,Custom Legal Services,South Korea,In Progress,281.15
+283,2026-03-18,Concierge Services,Italy,Cancelled,227.28
+284,2026-01-19,Specialized Academic Support,Netherlands,Cancelled,201.7
+285,2025-10-30,Custom Tier,Netherlands,Cancelled,347.33
+286,2026-02-11,Premium Tier,Netherlands,In Progress,50.53
+287,2025-12-19,Foundation Tier,UK,Completed,208.53
+288,2026-03-01,Mid Tier,UAE,Pending,98.08
+289,2026-03-19,Foundation Tier,USA,Pending,131.65
+290,2026-02-25,Specialized Academic Support,Mexico,Cancelled,107.87
+291,2025-12-02,Specialized Academic Support,Spain,Completed,224.3
+292,2026-04-02,Custom Tier,Germany,In Progress,104.16
+293,2026-03-07,Specialized Academic Support,Mexico,Pending,303.68
+294,2026-03-05,Custom Tier,USA,Completed,488.08
+295,2026-03-09,Family Visa Advisory,France,Cancelled,65.8
+296,2026-02-19,Foundation Tier,Spain,Cancelled,410.87
+297,2025-10-29,Specialized Academic Support,Netherlands,In Progress,192.8
+298,2026-01-19,Family Visa Advisory,UAE,Pending,80.18
+299,2025-12-01,Custom Tier,Canada,Cancelled,57.12
+300,2026-04-04,Premium Tier,UK,Cancelled,257.79
+301,2026-03-07,Specialized Academic Support,China,In Progress,266.13
+302,2025-12-31,Foundation Tier,South Korea,Completed,268.96
+303,2026-01-10,Family Visa Advisory,Italy,Completed,480.5
+304,2025-12-08,Mid Tier,Sweden,Completed,84.95
+305,2025-10-28,Specialized Academic Support,South Korea,Completed,492.39
+306,2025-11-13,Specialized Academic Support,Italy,Pending,159.43
+307,2026-01-21,Premium Tier,Pakistan,Pending,141.09
+308,2026-03-02,Family Visa Advisory,Netherlands,Cancelled,321.29
+309,2026-01-29,Family Visa Advisory,USA,In Progress,462.4
+310,2025-11-05,Custom Legal Services,China,Cancelled,267.23
+311,2026-03-21,Family Visa Advisory,France,Pending,461.71
+312,2025-11-14,Custom Tier,China,Completed,485.37
+313,2026-01-02,Foundation Tier,Mexico,In Progress,320.78
+314,2026-02-17,Concierge Services,Mexico,In Progress,217.68
+315,2026-02-02,Family Visa Advisory,South Korea,Cancelled,199.31
+316,2026-01-09,Specialized Academic Support,Netherlands,In Progress,185.94
+317,2026-01-19,Premium Tier,Italy,Cancelled,76.07
+318,2026-03-19,Mid Tier,Netherlands,Pending,291.0
+319,2025-12-18,Mid Tier,USA,Pending,444.02
+320,2025-12-22,Mid Tier,UK,Cancelled,224.15
+321,2026-03-14,Custom Tier,Australia,Completed,295.07
+322,2025-11-14,Custom Tier,South Korea,Cancelled,153.3
+323,2025-10-30,Concierge Services,Hong Kong,Completed,370.86
+324,2025-11-28,Foundation Tier,Mexico,Cancelled,288.17
+325,2025-12-15,Specialized Academic Support,Netherlands,Pending,175.85
+326,2026-04-08,Concierge Services,Brazil,Cancelled,57.05
+327,2026-02-26,Custom Legal Services,Hong Kong,Pending,50.76
+328,2026-04-04,Mid Tier,UAE,Cancelled,108.44
+329,2026-02-08,Foundation Tier,Brazil,In Progress,272.08
+330,2026-03-01,Premium Tier,UAE,Pending,66.3
+331,2026-02-11,Premium Tier,USA,Pending,489.17
+332,2025-12-08,Specialized Academic Support,Sweden,Pending,92.18
+333,2026-04-10,Mid Tier,Hong Kong,Completed,271.5
+334,2025-11-16,Custom Legal Services,Germany,Pending,192.17
+335,2026-03-09,Concierge Services,Germany,Completed,77.14
+336,2025-11-25,Custom Legal Services,Mexico,Cancelled,296.15
+337,2026-03-09,Family Visa Advisory,Singapore,Pending,314.5
+338,2026-01-01,Custom Tier,Singapore,Completed,406.96
+339,2026-02-14,Premium Tier,Australia,In Progress,335.16
+340,2026-04-12,Mid Tier,Italy,In Progress,289.61
+341,2026-04-14,Specialized Academic Support,France,Completed,374.95
+342,2025-12-02,Foundation Tier,USA,Pending,160.28
+343,2025-12-19,Premium Tier,South Korea,Cancelled,235.72
+344,2025-10-21,Foundation Tier,Mexico,Cancelled,423.41
+345,2026-02-01,Concierge Services,UK,Pending,283.41
+346,2026-01-22,Concierge Services,Brazil,Cancelled,157.59
+347,2026-02-10,Custom Legal Services,Pakistan,Pending,294.69
+348,2026-02-23,Mid Tier,Pakistan,Cancelled,228.49
+349,2025-12-08,Custom Legal Services,Pakistan,In Progress,324.3
+350,2025-12-03,Concierge Services,Hong Kong,Pending,180.43
+351,2026-02-01,Premium Tier,Canada,In Progress,169.79
+352,2026-03-17,Premium Tier,India,Cancelled,240.74
+353,2026-03-11,Foundation Tier,South Korea,Completed,106.91
+354,2025-11-11,Custom Tier,Germany,Pending,350.84
+355,2025-12-30,Premium Tier,Germany,Completed,257.5
+356,2026-04-11,Custom Legal Services,India,Pending,411.52
+357,2025-12-19,Specialized Academic Support,Australia,Completed,131.58
+358,2025-12-30,Custom Tier,India,Cancelled,85.77
+359,2025-12-16,Custom Tier,Netherlands,Cancelled,255.09
+360,2025-11-20,Mid Tier,Japan,Pending,435.89
+361,2025-11-28,Foundation Tier,India,Cancelled,159.94
+362,2026-03-01,Concierge Services,China,In Progress,382.67
+363,2026-03-21,Concierge Services,South Korea,In Progress,426.33
+364,2025-11-22,Family Visa Advisory,Pakistan,Completed,454.24
+365,2026-02-20,Mid Tier,UAE,Cancelled,121.78
+366,2026-02-23,Concierge Services,UAE,Completed,51.04
+367,2026-04-13,Custom Tier,UAE,Cancelled,389.43
+368,2026-01-10,Mid Tier,Australia,Pending,154.6
+369,2025-12-01,Custom Tier,Australia,Cancelled,304.26
+370,2025-11-13,Custom Tier,Japan,Pending,315.76
+371,2026-03-30,Foundation Tier,UK,Cancelled,396.44
+372,2026-02-22,Specialized Academic Support,France,Completed,230.56
+373,2026-01-28,Custom Tier,France,Pending,428.14
+374,2026-03-21,Custom Legal Services,Australia,Cancelled,426.91
+375,2026-02-27,Custom Legal Services,Hong Kong,Pending,242.84
+376,2025-10-20,Concierge Services,UK,In Progress,417.55
+377,2026-01-23,Specialized Academic Support,Mexico,Pending,104.92
+378,2025-11-15,Custom Legal Services,Japan,Pending,276.26
+379,2026-04-04,Specialized Academic Support,Germany,Completed,52.05
+380,2026-01-23,Premium Tier,Sweden,Completed,53.71
+381,2025-12-04,Family Visa Advisory,Brazil,Pending,264.51
+382,2025-11-01,Family Visa Advisory,Japan,Cancelled,129.15
+383,2026-04-13,Family Visa Advisory,USA,In Progress,251.53
+384,2025-10-21,Premium Tier,South Korea,Completed,301.67
+385,2025-11-26,Foundation Tier,USA,In Progress,153.61
+386,2026-03-19,Concierge Services,Sweden,Cancelled,156.78
+387,2026-04-11,Mid Tier,Singapore,Completed,347.39
+388,2026-03-20,Foundation Tier,Hong Kong,Cancelled,480.63
+389,2026-02-02,Mid Tier,Spain,Cancelled,294.44
+390,2026-03-30,Custom Legal Services,Spain,Cancelled,424.51
+391,2025-11-04,Premium Tier,Italy,In Progress,426.65
+392,2025-10-20,Premium Tier,India,Completed,310.85
+393,2026-01-17,Concierge Services,Spain,In Progress,385.86
+394,2026-03-03,Foundation Tier,Sweden,In Progress,327.56
+395,2026-03-28,Custom Legal Services,China,Cancelled,195.34
+396,2026-02-04,Concierge Services,Australia,In Progress,164.77
+397,2026-03-26,Custom Legal Services,Mexico,Completed,476.7
+398,2025-12-14,Mid Tier,Pakistan,Pending,131.59
+399,2025-10-26,Mid Tier,Canada,Pending,171.91
+400,2025-10-27,Premium Tier,France,In Progress,236.47
+401,2026-04-13,Mid Tier,Brazil,Completed,238.85
+402,2025-11-06,Specialized Academic Support,UAE,Pending,263.25
+403,2026-04-13,Custom Legal Services,Hong Kong,Cancelled,206.55
+404,2026-01-12,Mid Tier,Germany,Completed,105.16
+405,2025-11-16,Custom Tier,UK,In Progress,144.51
+406,2025-11-15,Specialized Academic Support,Spain,Cancelled,315.27
+407,2025-10-24,Family Visa Advisory,Canada,Pending,412.92
+408,2026-01-31,Specialized Academic Support,Canada,In Progress,258.59
+409,2025-12-03,Custom Tier,Netherlands,Cancelled,300.1
+410,2025-10-25,Custom Legal Services,UAE,Pending,303.43
+411,2026-02-18,Premium Tier,China,Cancelled,276.18
+412,2025-11-20,Concierge Services,Hong Kong,Pending,454.97
+413,2026-01-12,Custom Tier,Italy,In Progress,267.7
+414,2025-11-23,Concierge Services,Italy,In Progress,420.82
+415,2025-12-18,Specialized Academic Support,USA,Pending,334.65
+416,2026-02-24,Custom Legal Services,USA,Pending,155.28
+417,2026-01-15,Concierge Services,South Korea,Completed,176.89
+418,2025-12-10,Premium Tier,Japan,Cancelled,477.52
+419,2026-03-16,Concierge Services,Germany,Pending,106.94
+420,2025-12-19,Family Visa Advisory,UAE,Completed,175.92
+421,2026-02-03,Foundation Tier,UK,Completed,458.16
+422,2026-01-31,Specialized Academic Support,South Korea,Cancelled,413.05
+423,2026-03-04,Family Visa Advisory,Pakistan,Pending,218.01
+424,2025-12-05,Premium Tier,South Korea,Pending,395.79
+425,2026-02-17,Foundation Tier,UAE,In Progress,285.72
+426,2026-02-10,Concierge Services,Sweden,Pending,313.63
+427,2025-12-29,Foundation Tier,Canada,Completed,97.29
+428,2026-04-04,Custom Legal Services,Australia,Pending,359.69
+429,2025-10-23,Specialized Academic Support,UAE,In Progress,214.27
+430,2026-02-20,Custom Tier,Australia,Cancelled,360.25
+431,2025-11-14,Specialized Academic Support,Spain,Completed,137.16
+432,2026-01-02,Custom Legal Services,Spain,Completed,440.3
+433,2025-12-04,Custom Tier,Brazil,Pending,322.23
+434,2026-02-02,Mid Tier,South Korea,Pending,400.3
+435,2026-03-26,Custom Tier,France,In Progress,142.45
+436,2026-03-03,Mid Tier,Japan,Cancelled,112.8
+437,2026-01-30,Premium Tier,Brazil,Cancelled,200.99
+438,2026-01-01,Premium Tier,Sweden,Completed,267.26
+439,2026-02-06,Custom Tier,South Korea,In Progress,312.61
+440,2025-12-01,Premium Tier,China,Pending,209.59
+441,2025-12-18,Family Visa Advisory,UK,Pending,279.95
+442,2026-01-15,Premium Tier,Japan,In Progress,284.62
+443,2026-03-26,Specialized Academic Support,Canada,Pending,390.76
+444,2025-12-18,Custom Tier,Spain,In Progress,358.41
+445,2025-12-31,Premium Tier,Hong Kong,Cancelled,164.63
+446,2025-12-03,Premium Tier,Mexico,Cancelled,144.15
+447,2025-11-01,Concierge Services,Brazil,In Progress,416.85
+448,2025-10-26,Concierge Services,Singapore,In Progress,359.85
+449,2025-10-31,Mid Tier,Germany,Completed,284.92
+450,2026-01-01,Family Visa Advisory,Hong Kong,Cancelled,174.37
+451,2026-02-15,Specialized Academic Support,Spain,Pending,401.3
+452,2026-02-11,Custom Legal Services,Mexico,In Progress,321.25
+453,2026-01-25,Family Visa Advisory,Spain,In Progress,298.21
+454,2026-03-08,Custom Legal Services,Netherlands,Completed,374.91
+455,2025-11-01,Specialized Academic Support,Italy,In Progress,416.35
+456,2026-01-28,Premium Tier,France,Pending,498.96
+457,2026-02-22,Family Visa Advisory,Japan,Pending,226.37
+458,2026-03-27,Specialized Academic Support,India,Cancelled,69.35
+459,2025-10-17,Custom Tier,Sweden,In Progress,431.93
+460,2025-12-12,Specialized Academic Support,Japan,Completed,175.76
+461,2025-10-28,Family Visa Advisory,Sweden,Completed,334.67
+462,2026-04-05,Mid Tier,Singapore,Cancelled,362.76
+463,2025-10-23,Custom Legal Services,Australia,In Progress,399.92
+464,2026-01-06,Foundation Tier,Canada,Completed,372.16
+465,2025-12-09,Concierge Services,Japan,Pending,366.91
+466,2026-03-20,Mid Tier,China,Completed,50.43
+467,2025-11-01,Foundation Tier,Australia,Pending,301.25
+468,2025-11-29,Mid Tier,Australia,Pending,134.58
+469,2026-03-20,Family Visa Advisory,UAE,Cancelled,489.36
+470,2026-01-26,Custom Legal Services,Germany,Cancelled,411.93
+471,2026-02-03,Mid Tier,Japan,Pending,270.39
+472,2025-11-03,Concierge Services,Germany,In Progress,271.73
+473,2026-04-09,Family Visa Advisory,Pakistan,In Progress,164.16
+474,2026-01-05,Premium Tier,Pakistan,Pending,380.59
+475,2026-01-27,Custom Tier,Spain,Pending,51.08
+476,2025-11-14,Custom Legal Services,Japan,Cancelled,64.87
+477,2026-01-01,Custom Tier,Mexico,Completed,234.54
+478,2025-12-13,Custom Tier,USA,Pending,176.59
+479,2026-04-04,Foundation Tier,UK,Pending,381.77
+480,2026-01-31,Mid Tier,Canada,Cancelled,50.1
+481,2026-02-16,Specialized Academic Support,Sweden,Cancelled,495.62
+482,2025-10-26,Custom Tier,Sweden,Cancelled,245.07
+483,2025-12-25,Premium Tier,Japan,In Progress,249.53
+484,2026-02-28,Premium Tier,UK,Pending,260.99
+485,2026-01-27,Family Visa Advisory,Sweden,Cancelled,366.49
+486,2026-01-04,Family Visa Advisory,Japan,Cancelled,294.4
+487,2026-03-01,Specialized Academic Support,Brazil,Completed,230.94
+488,2026-04-02,Premium Tier,Germany,In Progress,308.52
+489,2026-02-12,Concierge Services,France,In Progress,341.62
+490,2026-01-02,Specialized Academic Support,UK,Cancelled,130.71
+491,2025-12-15,Custom Legal Services,Pakistan,In Progress,340.31
+492,2025-11-03,Specialized Academic Support,UK,Cancelled,139.08
+493,2026-01-22,Foundation Tier,Netherlands,Pending,257.84
+494,2025-12-09,Custom Legal Services,Brazil,Pending,293.24
+495,2025-12-07,Premium Tier,Hong Kong,Pending,193.1
+496,2026-01-23,Custom Tier,Italy,In Progress,323.63
+497,2025-11-10,Family Visa Advisory,UAE,In Progress,318.49
+498,2026-03-22,Concierge Services,Mexico,In Progress,484.71
+499,2025-11-02,Foundation Tier,Netherlands,Completed,412.77
+500,2025-12-08,Custom Legal Services,Italy,Completed,462.33
